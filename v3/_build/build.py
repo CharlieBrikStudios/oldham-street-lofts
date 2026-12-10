@@ -41,7 +41,7 @@ PAYSTACK = ('<div class="paystack">${STOPS.map((st,i)=>`<div class="paycard ${i=
   '</div>`).join("")}</div>')
 
 
-ANDY_CAL = "https://calendly.com/andy-brik-studios"   # Andy has no Oldham Street Lofts event yet: his booking page
+ANDY_CAL = "https://calendly.com/andy-brik-studios/oldham-street-lofts-preview-video-call"   # Andy's Oldham Street Lofts video call (made 10 Dec 2026)
 
 def to_andy(s, prefix):
     """Andy Davies's copy of the report: his name, title, photo, numbers, booking link and track record.
